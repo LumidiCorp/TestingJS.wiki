@@ -4,6 +4,8 @@
 
 ### Please take a look to _our _**Wiki **_pages_:
 
+![Editor Inspector](https://odininspector.com/files/pages/home/gifs/rpg_editor.gif)
+
 * [What is Lumidi Corp?](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
 * [How can I start working?](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
 * [Reporting Bug](https://help.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
